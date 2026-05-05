@@ -1,8 +1,11 @@
 {
   "compilerOptions": {
     "target": "ES2020",
-    "module": "ESNext",
-    "moduleResolution": "node",
+    /* 1. เปลี่ยน module เป็น Node16 หรือ NodeNext เพื่อรองรับมาตรฐานใหม่ */
+    "module": "Node16",
+    /* 2. เปลี่ยน moduleResolution เป็น Node16 ตามที่ Error แนะนำ */
+    "moduleResolution": "Node16",
+    
     "rootDir": "./src",
     "outDir": "./dist",
     "esModuleInterop": true,
@@ -14,7 +17,7 @@
     "declarationMap": true,
     "isolatedModules": true,
     "noUncheckedIndexedAccess": true,
-    "exactOptionalPropertyTypes": true, 
+    "exactOptionalPropertyTypes": true
   },
   "include": ["src"]
 }

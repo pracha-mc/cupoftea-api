@@ -1,0 +1,46 @@
+# --- Dependencies ---
+node_modules/
+.pnp
+.pnp.js
+
+# --- TypeScript ---
+dist/
+build/
+*.tsbuildinfo
+
+# --- Environment Variables (สำคัญมาก ห้ามเอาขึ้นเด็ดขาด!) ---
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+sync-gateway-config.json
+
+# --- Debug & Logs ---
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+logs
+*.log
+pnpm-debug.log*
+
+# --- IDE Configs ---
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# --- OS Files ---
+.DS_Store
+Thumbs.db
+
+# --- Testing ---
+coverage/
+.nyc_output
+
+# --- Database (กรณีมีไฟล์ db ท้องถิ่น) ---
+*.sqlite
+*.sqlite-journal
